@@ -1374,7 +1374,17 @@
         "#summer",
         "#friends"
       ],
-      "caption": "Friendship is mostly about pool access."
+      "caption": "Friendship is mostly about pool access.",
+      "posted_at": "2026-11-28T16:04:30",
+      "uri": "at://did:plc:xd6aezx2srwkebgyemyexipp/app.bsky.feed.post/3n3fm4wmmdt2q",
+      "ig_posted_at": "2026-11-28T16:04:43",
+      "ig_id": "18667095409004568",
+      "x_posted_at": "2026-11-28T16:04:47",
+      "x_id": "buffer:6b0b41ed64285fb33738e0ac",
+      "tt_posted_at": "2026-11-28T16:05:04",
+      "tt_id": "buffer:6b0b41f564285fb33738e22c",
+      "fb_posted_at": "2026-11-28T16:05:13",
+      "fb_id": "buffer:6b0b42021a50ad405068e3ce"
     },
     {
       "id": 55,

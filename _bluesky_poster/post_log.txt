@@ -878,3 +878,14 @@ RuntimeError: Buffer refused the TikTok post: Invalid post: Image could not be r
 [2026-11-28 05:40:51] facebook: posted item 53 (4279A5FB-2039-4CD1-92C2-8EC69BD8930A.JPG) -> sent to Facebook via Buffer (post 6b0aafaee126bb75971fe5d5) (extra post)
 [2026-11-28 05:40:52] Moved 4279A5FB-2039-4CD1-92C2-8EC69BD8930A.JPG into _posted (Dropbox).
 [2026-11-28 05:40:52] facebook: 174 memes left in the queue.
+[2026-11-28 16:04:30] bluesky: posted item 54 (CF6526E1-7267-4616-BE01-57C44DFF1AE0.JPG) -> at://did:plc:xd6aezx2srwkebgyemyexipp/app.bsky.feed.post/3n3fm4wmmdt2q
+[2026-11-28 16:04:30] bluesky: 173 memes left in the queue.
+[2026-11-28 16:04:43] instagram: posted item 54 (CF6526E1-7267-4616-BE01-57C44DFF1AE0.JPG) -> 18667095409004568
+[2026-11-28 16:04:43] instagram: 173 memes left in the queue.
+[2026-11-28 16:04:47] x: posted item 54 (CF6526E1-7267-4616-BE01-57C44DFF1AE0.JPG) -> sent to X via Buffer (post 6b0b41ed64285fb33738e0ac)
+[2026-11-28 16:04:47] x: 173 memes left in the queue.
+[2026-11-28 16:05:04] tiktok: posted item 54 (CF6526E1-7267-4616-BE01-57C44DFF1AE0.JPG) -> sent to TikTok via Buffer as a video with music (19 - Lofi Hip-Hop.mp3) (post 6b0b41f564285fb33738e22c)
+[2026-11-28 16:05:04] tiktok: 173 memes left in the queue.
+[2026-11-28 16:05:13] facebook: posted item 54 (CF6526E1-7267-4616-BE01-57C44DFF1AE0.JPG) -> sent to Facebook via Buffer (post 6b0b42021a50ad405068e3ce)
+[2026-11-28 16:05:14] Moved CF6526E1-7267-4616-BE01-57C44DFF1AE0.JPG into _posted (Dropbox).
+[2026-11-28 16:05:14] facebook: 173 memes left in the queue.
