@@ -889,3 +889,14 @@ RuntimeError: Buffer refused the TikTok post: Invalid post: Image could not be r
 [2026-11-28 16:05:13] facebook: posted item 54 (CF6526E1-7267-4616-BE01-57C44DFF1AE0.JPG) -> sent to Facebook via Buffer (post 6b0b42021a50ad405068e3ce)
 [2026-11-28 16:05:14] Moved CF6526E1-7267-4616-BE01-57C44DFF1AE0.JPG into _posted (Dropbox).
 [2026-11-28 16:05:14] facebook: 173 memes left in the queue.
+[2026-11-29 16:04:25] bluesky: posted item 55 (87E70512-785E-48D4-8E40-B08E13212461.JPG) -> at://did:plc:xd6aezx2srwkebgyemyexipp/app.bsky.feed.post/3n3i4lpvxeh2v
+[2026-11-29 16:04:25] bluesky: 172 memes left in the queue.
+[2026-11-29 16:04:37] instagram: posted item 55 (87E70512-785E-48D4-8E40-B08E13212461.JPG) -> 17908954065604743
+[2026-11-29 16:04:37] instagram: 172 memes left in the queue.
+[2026-11-29 16:04:41] x: posted item 55 (87E70512-785E-48D4-8E40-B08E13212461.JPG) -> sent to X via Buffer (post 6b0c936729c771e720d9403d)
+[2026-11-29 16:04:41] x: 172 memes left in the queue.
+[2026-11-29 16:04:57] tiktok: posted item 55 (87E70512-785E-48D4-8E40-B08E13212461.JPG) -> sent to TikTok via Buffer as a video with music (04 - Comic Humor Memes TikTok Music (MFCC).mp3) (post 6b0c936f3e3c740122e7e211)
+[2026-11-29 16:04:57] tiktok: 172 memes left in the queue.
+[2026-11-29 16:05:04] facebook: posted item 55 (87E70512-785E-48D4-8E40-B08E13212461.JPG) -> sent to Facebook via Buffer (post 6b0c937bfdca5b48940300d7)
+[2026-11-29 16:05:06] Moved 87E70512-785E-48D4-8E40-B08E13212461.JPG into _posted (Dropbox).
+[2026-11-29 16:05:06] facebook: 172 memes left in the queue.
