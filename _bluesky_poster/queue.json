@@ -1426,7 +1426,17 @@
         "#capybara",
         "#animals"
       ],
-      "caption": "Respect the specimen."
+      "caption": "Respect the specimen.",
+      "posted_at": "2026-11-30T16:04:55",
+      "uri": "at://did:plc:xd6aezx2srwkebgyemyexipp/app.bsky.feed.post/3n3kn3jc3gh2x",
+      "ig_posted_at": "2026-11-30T16:05:05",
+      "ig_id": "18117189458154807",
+      "x_posted_at": "2026-11-30T16:05:10",
+      "x_id": "buffer:6b0de50426969558971eeb91",
+      "tt_posted_at": "2026-11-30T16:05:27",
+      "tt_id": "buffer:6b0de50d5e19fb965a1f9085",
+      "fb_posted_at": "2026-11-30T16:05:34",
+      "fb_id": "buffer:6b0de5192128b55f67246590"
     },
     {
       "id": 57,
