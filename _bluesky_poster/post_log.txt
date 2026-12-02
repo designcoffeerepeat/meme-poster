@@ -924,3 +924,53 @@ RuntimeError: Buffer refused the TikTok post: Invalid post: Image could not be r
 [2026-12-01 16:07:58] Moved 0381EA6C-0F0C-462A-8D97-A7A4A96507B8.JPG into _posted (Dropbox).
 [2026-12-01 16:07:58] facebook: 194 memes left in the queue.
 [2026-12-02 06:36:31] New-meme check: 0 new meme(s) copied to _inbox for the Tuesday job.
+[2026-12-02 16:04:58] bluesky: posted item 58 (01391DE7-6C7C-44A8-8B17-A99B155258E1.JPG) -> at://did:plc:xd6aezx2srwkebgyemyexipp/app.bsky.feed.post/3n3pnzh6kxy27
+[2026-12-02 16:04:58] bluesky: 193 memes left in the queue.
+[2026-12-02 16:06:34] instagram: ERROR posting item 58 (01391DE7-6C7C-44A8-8B17-A99B155258E1.JPG): POST https://graph.instagram.com/17841460760533008/media failed: HTTP 400 {"error":{"message":"The image format is not supported.","type":"OAuthException","code":36001,"error_subcode":2207083,"is_transient":false,"error_user_title":"Unknown Image Format","error_user_msg":"The image could not be processed because its format could not be recognized. This usually means the file is corrupted, not a valid image, or the URL returned an error page instead of an image. Please verify that the image_url points to a valid image file in a supported format (JPEG, PNG, GIF, WebP, H
+Traceback (most recent call last):
+  File "/home/runner/work/meme-poster/meme-poster/_bluesky_poster/post_meme.py", line 1054, in main
+    ref = POSTERS[p](cfg, item, paths)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/meme-poster/meme-poster/_bluesky_poster/post_meme.py", line 442, in ig_post
+    container = api.post(f"{user_id}/media", image_url=url, caption=caption,
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/meme-poster/meme-poster/_bluesky_poster/post_meme.py", line 406, in post
+    return json.loads(http("POST", f"{self.base}/{path}",
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/meme-poster/meme-poster/_bluesky_poster/post_meme.py", line 125, in http
+    raise RuntimeError(f"{method} {url.split('?')[0]} failed: HTTP {e.code} {detail}") from None
+RuntimeError: POST https://graph.instagram.com/17841460760533008/media failed: HTTP 400 {"error":{"message":"The image format is not supported.","type":"OAuthException","code":36001,"error_subcode":2207083,"is_transient":false,"error_user_title":"Unknown Image Format","error_user_msg":"The image could not be processed because its format could not be recognized. This usually means the file is corrupted, not a valid image, or the URL returned an error page instead of an image. Please verify that the image_url points to a valid image file in a supported format (JPEG, PNG, GIF, WebP, H
+[2026-12-02 16:08:08] x: ERROR posting item 58 (01391DE7-6C7C-44A8-8B17-A99B155258E1.JPG): Buffer refused the X post: Invalid post: Image could not be read from its URL.
+Traceback (most recent call last):
+  File "/home/runner/work/meme-poster/meme-poster/_bluesky_poster/post_meme.py", line 1054, in main
+    ref = POSTERS[p](cfg, item, paths)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/meme-poster/meme-poster/_bluesky_poster/post_meme.py", line 747, in x_post
+    return x_post_via_buffer(cfg, item, paths)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/meme-poster/meme-poster/_bluesky_poster/post_meme.py", line 732, in x_post_via_buffer
+    pid = buffer_post_with_alt(cfg, item, paths, "x", "X")
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/meme-poster/meme-poster/_bluesky_poster/post_meme.py", line 727, in buffer_post_with_alt
+    raise RuntimeError(f"Buffer refused the {label} post: {res.get('message')}")
+RuntimeError: Buffer refused the X post: Invalid post: Image could not be read from its URL.
+[2026-12-02 16:09:48] tiktok: music video didn't work (Invalid post: Video could not be read from its URL.) - posting as a photo instead.
+[2026-12-02 16:11:22] tiktok: ERROR posting item 58 (01391DE7-6C7C-44A8-8B17-A99B155258E1.JPG): Buffer refused the TikTok post: Invalid post: Image could not be read from its URL.
+Traceback (most recent call last):
+  File "/home/runner/work/meme-poster/meme-poster/_bluesky_poster/post_meme.py", line 1054, in main
+    ref = POSTERS[p](cfg, item, paths)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/meme-poster/meme-poster/_bluesky_poster/post_meme.py", line 680, in tiktok_post
+    raise RuntimeError(f"Buffer refused the TikTok post: {res.get('message')}")
+RuntimeError: Buffer refused the TikTok post: Invalid post: Image could not be read from its URL.
+[2026-12-02 16:12:57] facebook: ERROR posting item 58 (01391DE7-6C7C-44A8-8B17-A99B155258E1.JPG): Buffer refused the Facebook post: Invalid post: Image could not be read from its URL.
+Traceback (most recent call last):
+  File "/home/runner/work/meme-poster/meme-poster/_bluesky_poster/post_meme.py", line 1054, in main
+    ref = POSTERS[p](cfg, item, paths)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/meme-poster/meme-poster/_bluesky_poster/post_meme.py", line 739, in facebook_post
+    pid = buffer_post_with_alt(cfg, item, paths, "facebook", "Facebook")
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/meme-poster/meme-poster/_bluesky_poster/post_meme.py", line 727, in buffer_post_with_alt
+    raise RuntimeError(f"Buffer refused the {label} post: {res.get('message')}")
+RuntimeError: Buffer refused the Facebook post: Invalid post: Image could not be read from its URL.
