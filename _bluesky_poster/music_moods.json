@@ -1,0 +1,83 @@
+{
+  "_readme": "Mood tags for the TikTok music in the Dropbox memes folder's _music subfolder. Keys are track titles: the file name without its number prefix (\"19 - \") and extension. A meme's TikTok track is picked at random from the tracks tagged with its \"mood\" in queue.json, skipping the last 3 tracks used. Moods are listed under \"moods\". Tracks missing here are only used when no tagged track fits. Add or change tags freely.",
+  "moods": {
+    "deadpan": "dry, sarcastic, tired, relatable, existential or bleak humor; the default house style",
+    "silly": "goofy, absurd, cartoonish, puns and wordplay, harmless nonsense",
+    "sneaky": "mischief, scheming, pettiness, villains, getting caught or getting away with something",
+    "chaotic": "unhinged, rage, loud or frantic energy, aggressive confidence",
+    "nostalgic": "retro, 80s/90s, old-timey, historical or medieval",
+    "wholesome": "sweet, cozy, cute animals, genuinely kind"
+  },
+  "tracks": {
+    "Funny Comedy Quirky Background Music": [
+      "sneaky",
+      "silly"
+    ],
+    "Mousey McMousekewitz": [
+      "sneaky"
+    ],
+    "Prank": [
+      "sneaky",
+      "silly"
+    ],
+    "Comic Humor Memes TikTok Music (MFCC)": [
+      "silly",
+      "chaotic"
+    ],
+    "Humor Comic TikTok Memes Music": [
+      "silly",
+      "chaotic"
+    ],
+    "Comedy Funny Background Music": [
+      "silly"
+    ],
+    "Funny Comedy Cartoon Background Music": [
+      "silly"
+    ],
+    "Funny Cartoon": [
+      "silly"
+    ],
+    "Funny Background Music": [
+      "silly",
+      "wholesome"
+    ],
+    "Comedy Cartoon Funny Background Music": [
+      "silly"
+    ],
+    "Funny 1920s Foxtrot Dance Tune": [
+      "nostalgic",
+      "silly"
+    ],
+    "Vlog Funny": [
+      "wholesome"
+    ],
+    "Funny Energy": [
+      "chaotic"
+    ],
+    "Lofi Midnight Club": [
+      "deadpan"
+    ],
+    "Lofi Coffee Shop": [
+      "deadpan",
+      "wholesome"
+    ],
+    "Vintage Lofi": [
+      "nostalgic",
+      "deadpan"
+    ],
+    "Lofi 90s": [
+      "nostalgic",
+      "deadpan"
+    ],
+    "Lofi Gaming": [
+      "deadpan"
+    ],
+    "Lofi Hip-Hop": [
+      "deadpan"
+    ],
+    "Lofi Study - Calm Peaceful Chill Hop": [
+      "deadpan",
+      "wholesome"
+    ]
+  }
+}
