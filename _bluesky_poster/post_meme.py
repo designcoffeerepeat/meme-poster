@@ -625,9 +625,11 @@ MUSIC_EXTS = (".mp3", ".m4a", ".aac", ".wav", ".ogg")
 VIDEO_SECONDS = 12
 
 
-def pick_music():
-    """A random track from the memes folder's _music subfolder (Dropbox or local), or None."""
-    import random
+def pick_music(item=None):
+    """A track from the memes folder's _music subfolder (Dropbox or local) whose mood fits
+    the meme (see music_mood.py), or None."""
+    from music_mood import choose_track
+    item = item or {}
     try:
         if DBX is not None:
             folder = DBX.folder + "/_music"
@@ -641,12 +643,16 @@ def pick_music():
                 raise
             if not names:
                 return None
-            name = random.choice(names)
+            name, mood = choose_track(names, item, LOG_PATH)
+            log(f"tiktok: mood {mood} -> {name}")
             dest = os.path.join(DBX.tmp, "music_" + name)
             return DBX.download(f"{folder}/{name}", dest)
         folder = os.path.join(MEME_DIR, "_music")
         names = [n for n in os.listdir(folder) if n.lower().endswith(MUSIC_EXTS)]
-        return os.path.join(folder, random.choice(names)) if names else None
+        name, mood = choose_track(names, item, LOG_PATH)
+        if name:
+            log(f"tiktok: mood {mood} -> {name}")
+        return os.path.join(folder, name) if name else None
     except Exception as e:
         if "not_found" not in str(e) and not isinstance(e, FileNotFoundError):
             log(f"tiktok: couldn't get background music ({e}) - posting as a photo.")
@@ -691,7 +697,7 @@ def tiktok_post(cfg, item, paths):
     base = {"text": text, "channelId": cfg["tiktok"]["channel_id"],
             "schedulingType": "automatic", "mode": "shareNow"}
     res, kind = None, "photo"
-    track = pick_music()
+    track = pick_music(item)
     if track:
         try:
             video = make_music_video(tiktok_prepare(paths[0]), track)
@@ -1065,6 +1071,9 @@ def main(argv):
             for img, path in zip(item["images"], paths):
                 print(f"  image: {img['file']}")
                 print(f"  alt:   {img['alt'][:MAX_ALT_CHARS]}")
+            if p == "tiktok":
+                from music_mood import meme_mood
+                print(f"  music mood: {meme_mood(item)}")
             if p == "instagram":
                 _, size = ig_prepare_image(paths[0])
                 print(f"  instagram version: {size[0]}x{size[1]} JPEG")
