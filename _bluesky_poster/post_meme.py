@@ -354,41 +354,75 @@ def ig_prepare_image(path):
     return buf.getvalue(), im.size
 
 
+def _hosted_ok(url, mime):
+    """True if the temporary URL really serves our file (not an error page).
+    Uses a plain non-browser request, like Instagram/Buffer's fetchers do."""
+    if url.startswith("http") and not url.startswith("https://"):
+        return False
+    try:
+        req = urllib.request.Request(url, headers={"Range": "bytes=0-63"})
+        with urllib.request.urlopen(req, timeout=30) as resp:
+            head = resp.read(64)
+    except Exception:
+        return False
+    if mime == "video/mp4":
+        return head[4:8] == b"ftyp"
+    return head[:3] == b"\xff\xd8\xff" or head[:8] == b"\x89PNG\r\n\x1a\n"
+
+
 def host_temporarily(jpeg_bytes, cfg, keep="1h", ext="jpg", mime="image/jpeg"):
     """Instagram fetches images from a public URL, so park the file on a
     temporary host for a few hours (it deletes itself afterwards)."""
     name = f"meme_{uuid.uuid4().hex[:10]}.{ext}"
     hosts = cfg.get("_test_hosts") or ["litterbox", "uguu", "tmpfiles"]
     errors = []
+    unverified = None
     for attempt in range(2):                         # two passes over all hosts
         for host in hosts:
             try:
-                if host == "litterbox":
-                    body, ctype = multipart({"reqtype": "fileupload", "time": keep},
-                                            "fileToUpload", name, jpeg_bytes, mime)
-                    url = http("POST", "https://litterbox.catbox.moe/resources/internals/api.php",
-                               data=body, headers={"Content-Type": ctype, "User-Agent": BROWSER_UA}
-                               ).decode().strip()
-                    if url.startswith("https://"):
-                        return url
-                    errors.append(f"litterbox: {url[:120]}")
-                elif host == "uguu":
-                    body, ctype = multipart({}, "files[]", name, jpeg_bytes, mime)
-                    out = json.loads(http("POST", "https://uguu.se/upload", data=body,
-                                          headers={"Content-Type": ctype, "User-Agent": BROWSER_UA}))
-                    return out["files"][0]["url"]
-                elif host == "tmpfiles":
-                    body, ctype = multipart({}, "file", name, jpeg_bytes, mime)
-                    out = json.loads(http("POST", "https://tmpfiles.org/api/v1/upload", data=body,
-                                          headers={"Content-Type": ctype, "User-Agent": BROWSER_UA}))
-                    url = out["data"]["url"].replace("http://", "https://")
-                    return url.replace("tmpfiles.org/", "tmpfiles.org/dl/", 1)
-                elif host.startswith("http"):           # test hook: a direct URL
-                    return host
+                url = _upload_to_host(host, name, jpeg_bytes, keep, mime)
+                if not url:
+                    continue
+                if host.startswith("http") or _hosted_ok(url, mime):
+                    if attempt or host != hosts[0]:
+                        log(f"Temporary image host used: {host}")
+                    return url
+                errors.append(f"{host}: uploaded but the link doesn't serve the file")
+                unverified = unverified or url
             except Exception as e:                      # try the next host
                 errors.append(f"{host}: {str(e)[:150]}")
         time.sleep(20)
+    if unverified:                                    # last resort: old behaviour
+        log("Temporary hosts failed the check (" + "; ".join(errors)[:400] + ") - trying anyway.")
+        return unverified
     raise RuntimeError("could not host the image for Instagram: " + "; ".join(errors))
+
+
+def _upload_to_host(host, name, jpeg_bytes, keep, mime):
+    """Upload to one temporary host and return its public URL."""
+    if host == "litterbox":
+        body, ctype = multipart({"reqtype": "fileupload", "time": keep},
+                                "fileToUpload", name, jpeg_bytes, mime)
+        url = http("POST", "https://litterbox.catbox.moe/resources/internals/api.php",
+                   data=body, headers={"Content-Type": ctype, "User-Agent": BROWSER_UA}
+                   ).decode().strip()
+        if url.startswith("https://"):
+            return url
+        raise RuntimeError(url[:120])
+    if host == "uguu":
+        body, ctype = multipart({}, "files[]", name, jpeg_bytes, mime)
+        out = json.loads(http("POST", "https://uguu.se/upload", data=body,
+                              headers={"Content-Type": ctype, "User-Agent": BROWSER_UA}))
+        return out["files"][0]["url"]
+    if host == "tmpfiles":
+        body, ctype = multipart({}, "file", name, jpeg_bytes, mime)
+        out = json.loads(http("POST", "https://tmpfiles.org/api/v1/upload", data=body,
+                              headers={"Content-Type": ctype, "User-Agent": BROWSER_UA}))
+        url = out["data"]["url"].replace("http://", "https://")
+        return url.replace("tmpfiles.org/", "tmpfiles.org/dl/", 1)
+    if host.startswith("http"):                       # test hook: a direct URL
+        return host
+    return None
 
 
 class Insta:
