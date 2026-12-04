@@ -1029,3 +1029,58 @@ Traceback (most recent call last):
   File "/home/runner/work/meme-poster/meme-poster/_bluesky_poster/post_meme.py", line 761, in buffer_post_with_alt
     raise RuntimeError(f"Buffer refused the {label} post: {res.get('message')}")
 RuntimeError: Buffer refused the Facebook post: Invalid post: Image could not be read from its URL.
+[2026-12-04 16:04:17] bluesky: posted item 60 (4AA964EC-EE77-49EF-929E-5746882AD94B.JPG) -> at://did:plc:xd6aezx2srwkebgyemyexipp/app.bsky.feed.post/3n3uow2ps6m2z
+[2026-12-04 16:04:17] bluesky: 191 memes left in the queue.
+[2026-12-04 16:08:00] Temporary hosts failed the check (litterbox: POST https://litterbox.catbox.moe/resources/internals/api.php failed: HTTP 500 <!doctype html><html lang="en"><meta charset="UTF-8"><meta content="nof; uguu: POST https://uguu.se/upload failed: no connection (<urlopen error [Errno -2] Name or service not known>); tmpfiles: uploaded but the link doesn't serve the file; litterbox: POST https://litterbox.catbox.moe/resources/internals/api.) - trying anyway.
+[2026-12-04 16:08:01] instagram: ERROR posting item 58 (01391DE7-6C7C-44A8-8B17-A99B155258E1.JPG): POST https://graph.instagram.com/17841460760533008/media failed: HTTP 400 {"error":{"message":"The image format is not supported.","type":"OAuthException","code":36001,"error_subcode":2207083,"is_transient":false,"error_user_title":"Unknown Image Format","error_user_msg":"The image could not be processed because its format could not be recognized. This usually means the file is corrupted, not a valid image, or the URL returned an error page instead of an image. Please verify that the image_url points to a valid image file in a supported format (JPEG, PNG, GIF, WebP, H
+Traceback (most recent call last):
+  File "/home/runner/work/meme-poster/meme-poster/_bluesky_poster/post_meme.py", line 1088, in main
+    ref = POSTERS[p](cfg, item, paths)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/meme-poster/meme-poster/_bluesky_poster/post_meme.py", line 476, in ig_post
+    container = api.post(f"{user_id}/media", image_url=url, caption=caption,
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/meme-poster/meme-poster/_bluesky_poster/post_meme.py", line 440, in post
+    return json.loads(http("POST", f"{self.base}/{path}",
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/meme-poster/meme-poster/_bluesky_poster/post_meme.py", line 125, in http
+    raise RuntimeError(f"{method} {url.split('?')[0]} failed: HTTP {e.code} {detail}") from None
+RuntimeError: POST https://graph.instagram.com/17841460760533008/media failed: HTTP 400 {"error":{"message":"The image format is not supported.","type":"OAuthException","code":36001,"error_subcode":2207083,"is_transient":false,"error_user_title":"Unknown Image Format","error_user_msg":"The image could not be processed because its format could not be recognized. This usually means the file is corrupted, not a valid image, or the URL returned an error page instead of an image. Please verify that the image_url points to a valid image file in a supported format (JPEG, PNG, GIF, WebP, H
+[2026-12-04 16:11:43] Temporary hosts failed the check (litterbox: POST https://litterbox.catbox.moe/resources/internals/api.php failed: HTTP 500 <!doctype html><html lang="en"><meta charset="UTF-8"><meta content="nof; uguu: POST https://uguu.se/upload failed: no connection (<urlopen error [Errno -2] Name or service not known>); tmpfiles: uploaded but the link doesn't serve the file; litterbox: POST https://litterbox.catbox.moe/resources/internals/api.) - trying anyway.
+[2026-12-04 16:11:44] x: ERROR posting item 58 (01391DE7-6C7C-44A8-8B17-A99B155258E1.JPG): Buffer refused the X post: Invalid post: Image could not be read from its URL.
+Traceback (most recent call last):
+  File "/home/runner/work/meme-poster/meme-poster/_bluesky_poster/post_meme.py", line 1088, in main
+    ref = POSTERS[p](cfg, item, paths)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/meme-poster/meme-poster/_bluesky_poster/post_meme.py", line 781, in x_post
+    return x_post_via_buffer(cfg, item, paths)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/meme-poster/meme-poster/_bluesky_poster/post_meme.py", line 766, in x_post_via_buffer
+    pid = buffer_post_with_alt(cfg, item, paths, "x", "X")
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/meme-poster/meme-poster/_bluesky_poster/post_meme.py", line 761, in buffer_post_with_alt
+    raise RuntimeError(f"Buffer refused the {label} post: {res.get('message')}")
+RuntimeError: Buffer refused the X post: Invalid post: Image could not be read from its URL.
+[2026-12-04 16:15:30] Temporary hosts failed the check (litterbox: POST https://litterbox.catbox.moe/resources/internals/api.php failed: HTTP 500 <!doctype html><html lang="en"><meta charset="UTF-8"><meta content="nof; uguu: POST https://uguu.se/upload failed: no connection (<urlopen error [Errno -2] Name or service not known>); tmpfiles: uploaded but the link doesn't serve the file; litterbox: POST https://litterbox.catbox.moe/resources/internals/api.) - trying anyway.
+[2026-12-04 16:15:31] tiktok: music video didn't work (Invalid post: Video could not be read from its URL.) - posting as a photo instead.
+[2026-12-04 16:19:13] Temporary hosts failed the check (litterbox: POST https://litterbox.catbox.moe/resources/internals/api.php failed: HTTP 500 <!doctype html><html lang="en"><meta charset="UTF-8"><meta content="nof; uguu: POST https://uguu.se/upload failed: no connection (<urlopen error [Errno -2] Name or service not known>); tmpfiles: uploaded but the link doesn't serve the file; litterbox: POST https://litterbox.catbox.moe/resources/internals/api.) - trying anyway.
+[2026-12-04 16:19:15] tiktok: ERROR posting item 58 (01391DE7-6C7C-44A8-8B17-A99B155258E1.JPG): Buffer refused the TikTok post: Invalid post: Image could not be read from its URL.
+Traceback (most recent call last):
+  File "/home/runner/work/meme-poster/meme-poster/_bluesky_poster/post_meme.py", line 1088, in main
+    ref = POSTERS[p](cfg, item, paths)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/meme-poster/meme-poster/_bluesky_poster/post_meme.py", line 714, in tiktok_post
+    raise RuntimeError(f"Buffer refused the TikTok post: {res.get('message')}")
+RuntimeError: Buffer refused the TikTok post: Invalid post: Image could not be read from its URL.
+[2026-12-04 16:22:57] Temporary hosts failed the check (litterbox: POST https://litterbox.catbox.moe/resources/internals/api.php failed: HTTP 500 <!doctype html><html lang="en"><meta charset="UTF-8"><meta content="nof; uguu: POST https://uguu.se/upload failed: no connection (<urlopen error [Errno -2] Name or service not known>); tmpfiles: uploaded but the link doesn't serve the file; litterbox: POST https://litterbox.catbox.moe/resources/internals/api.) - trying anyway.
+[2026-12-04 16:22:59] facebook: ERROR posting item 58 (01391DE7-6C7C-44A8-8B17-A99B155258E1.JPG): Buffer refused the Facebook post: Invalid post: Image could not be read from its URL.
+Traceback (most recent call last):
+  File "/home/runner/work/meme-poster/meme-poster/_bluesky_poster/post_meme.py", line 1088, in main
+    ref = POSTERS[p](cfg, item, paths)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/meme-poster/meme-poster/_bluesky_poster/post_meme.py", line 773, in facebook_post
+    pid = buffer_post_with_alt(cfg, item, paths, "facebook", "Facebook")
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/meme-poster/meme-poster/_bluesky_poster/post_meme.py", line 761, in buffer_post_with_alt
+    raise RuntimeError(f"Buffer refused the {label} post: {res.get('message')}")
+RuntimeError: Buffer refused the Facebook post: Invalid post: Image could not be read from its URL.
