@@ -1468,3 +1468,4 @@ Traceback (most recent call last):
   File "/home/runner/work/meme-poster/meme-poster/_bluesky_poster/post_meme.py", line 761, in buffer_post_with_alt
     raise RuntimeError(f"Buffer refused the {label} post: {res.get('message')}")
 RuntimeError: Buffer refused the Facebook post: Invalid post: Image could not be read from its URL.
+[2026-12-08 18:55:30] New-meme check: 0 new meme(s) copied to _inbox for the Tuesday job.
