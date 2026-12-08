@@ -1412,3 +1412,4 @@ Traceback (most recent call last):
   File "/home/runner/work/meme-poster/meme-poster/_bluesky_poster/post_meme.py", line 761, in buffer_post_with_alt
     raise RuntimeError(f"Buffer refused the {label} post: {res.get('message')}")
 RuntimeError: Buffer refused the Facebook post: Invalid post: Image could not be read from its URL.
+[2026-12-08 13:43:52] New-meme check: 8 new meme(s) copied to _inbox for the Tuesday job: hopefully-this-never-ever-happens-to-a-human-after-the-v0-dy9bw5beyd5i1.webp, 93C04F5F-361F-4B49-8F7D-B7178F3AEB62.JPG, 5CBEC3DE-41DD-42A1-8C3C-142B4E66867D.JPG, 9825C213-0E35-45D4-AB4E-50B96E47060B.JPG, 152AE270-ABD4-479A-920B-F96A51D7DDF2.JPG, F4144084-518F-4C3E-A427-0BFDFC163CA9.JPG, 51339F6A-0836-4F99-91AC-CA8809BFEF56.JPG, 2FD7E9E3-A004-49C2-AB3C-26FB2A171B69.JPG
