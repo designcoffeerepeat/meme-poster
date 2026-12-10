@@ -82,6 +82,8 @@ jobs:
       - name: Run
         if: steps.mode.outputs.mode != 'none'
         working-directory: _bluesky_poster
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
         run: |
           case "${{ steps.mode.outputs.mode }}" in
             post)     python post_meme.py ;;

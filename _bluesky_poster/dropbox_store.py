@@ -6,6 +6,7 @@ PC switched off.
 Needs config["dropbox"] = {"app_key": ..., "refresh_token": ..., "folder": "/xVault Temp/memes"}
 (written by move_to_github.bat on the PC).
 """
+import calendar
 import json
 import os
 import tempfile
@@ -29,6 +30,8 @@ class DropboxStore:
         self.refresh_token = dbx_cfg["refresh_token"]
         self.folder = "/" + dbx_cfg["folder"].strip("/")
         self.posted = self.folder + "/_posted"
+        self.hosting = self.folder + "/_hosting"
+        self._hosting_cleaned = False
         self._token = None
         self._token_until = 0
         self.tmp = tempfile.mkdtemp(prefix="memes_")
@@ -126,3 +129,25 @@ class DropboxStore:
             if "from_lookup/not_found" in str(e):
                 return False          # already moved (or deleted)
             raise
+
+    def host_temporarily(self, data, name):
+        """Upload bytes to the _hosting subfolder and return a direct link that
+        works for about 4 hours (Dropbox temporary link). Files older than two
+        days in _hosting are deleted the first time this runs."""
+        if not self._hosting_cleaned:
+            self._hosting_cleaned = True
+            try:
+                res = self._rpc("files/list_folder", {"path": self.hosting, "limit": 2000})
+                cutoff = time.time() - 2 * 86400
+                for e in res["entries"]:
+                    when = e.get("server_modified", "")
+                    if e[".tag"] == "file" and when and calendar.timegm(
+                            time.strptime(when, "%Y-%m-%dT%H:%M:%SZ")) < cutoff:
+                        self._rpc("files/delete_v2", {"path": e["path_lower"]})
+            except DropboxError:
+                pass                                   # folder doesn't exist yet
+        path = f"{self.hosting}/{name}"
+        self._raw(CONTENT + "files/upload", data,
+                  {"Dropbox-API-Arg": json.dumps({"path": path, "mode": "overwrite", "mute": True}),
+                   "Content-Type": "application/octet-stream"})
+        return self._rpc("files/get_temporary_link", {"path": path})["link"]
