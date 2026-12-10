@@ -374,7 +374,10 @@ def host_temporarily(jpeg_bytes, cfg, keep="1h", ext="jpg", mime="image/jpeg"):
     """Instagram fetches images from a public URL, so park the file on a
     temporary host for a few hours (it deletes itself afterwards)."""
     name = f"meme_{uuid.uuid4().hex[:10]}.{ext}"
-    hosts = cfg.get("_test_hosts") or ["litterbox", "uguu", "tmpfiles"]
+    hosts = cfg.get("_test_hosts") or (
+        (["dropbox"] if DBX is not None else [])
+        + (["github"] if os.environ.get("GITHUB_TOKEN") and os.environ.get("GITHUB_REPOSITORY") else [])
+        + ["litterbox", "uguu", "tmpfiles"])
     errors = []
     unverified = None
     for attempt in range(2):                         # two passes over all hosts
@@ -398,8 +401,41 @@ def host_temporarily(jpeg_bytes, cfg, keep="1h", ext="jpg", mime="image/jpeg"):
     raise RuntimeError("could not host the image for Instagram: " + "; ".join(errors))
 
 
+_GH_BRANCH = "media-hosting"
+_gh_branch_ready = False
+
+
+def _github_host(name, data):
+    """Put the file on a scratch branch of this (public) repo and return its
+    raw.githubusercontent.com link. The branch is reset to main once per run,
+    so old files don't pile up."""
+    global _gh_branch_ready
+    repo, token = os.environ["GITHUB_REPOSITORY"], os.environ["GITHUB_TOKEN"]
+    api = f"https://api.github.com/repos/{repo}"
+    h = {"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json",
+         "Content-Type": "application/json", "User-Agent": "meme-poster"}
+    if not _gh_branch_ready:
+        base = json.loads(http("GET", f"{api}/git/ref/heads/main", headers=h))["object"]["sha"]
+        try:
+            http("PATCH", f"{api}/git/refs/heads/{_GH_BRANCH}", headers=h,
+                 data=json.dumps({"sha": base, "force": True}).encode(), tries=1)
+        except RuntimeError:
+            http("POST", f"{api}/git/refs", headers=h,
+                 data=json.dumps({"ref": f"refs/heads/{_GH_BRANCH}", "sha": base}).encode())
+        _gh_branch_ready = True
+    path = f"hosting/{name}"
+    http("PUT", f"{api}/contents/{path}", headers=h, data=json.dumps({
+        "message": f"temporary media {name}", "branch": _GH_BRANCH,
+        "content": base64.b64encode(data).decode()}).encode())
+    return f"https://raw.githubusercontent.com/{repo}/{_GH_BRANCH}/{path}"
+
+
 def _upload_to_host(host, name, jpeg_bytes, keep, mime):
     """Upload to one temporary host and return its public URL."""
+    if host == "dropbox":
+        return DBX.host_temporarily(jpeg_bytes, name)
+    if host == "github":
+        return _github_host(name, jpeg_bytes)
     if host == "litterbox":
         body, ctype = multipart({"reqtype": "fileupload", "time": keep},
                                 "fileToUpload", name, jpeg_bytes, mime)
