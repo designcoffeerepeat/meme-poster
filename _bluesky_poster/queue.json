@@ -1481,18 +1481,14 @@
       "caption": "Self-awareness is overrated anyway.",
       "posted_at": "2026-12-02T16:04:58",
       "uri": "at://did:plc:xd6aezx2srwkebgyemyexipp/app.bsky.feed.post/3n3pnzh6kxy27",
-      "ig_posted_at": "2026-12-10T11:36:58",
-      "ig_id": "18113873717337759",
-      "instagram_catchup": true,
-      "x_posted_at": "2026-12-10T11:37:03",
-      "x_id": "buffer:6b1ad52edebf858b01a910fb",
-      "x_catchup": true,
-      "tt_posted_at": "2026-12-10T11:37:23",
-      "tt_id": "buffer:6b1ad5388ca816b7a63092d6",
-      "tiktok_catchup": true,
-      "fb_posted_at": "2026-12-10T11:37:29",
-      "fb_id": "buffer:6b1ad545c5714f8d6e1b8927",
-      "facebook_catchup": true
+      "ig_posted_at": "2026-12-10T17:27:29",
+      "ig_id": "18031833338702514",
+      "x_posted_at": "2026-12-10T17:27:32",
+      "x_id": "buffer:6b1b2753ffb008d725855152",
+      "tt_posted_at": "2026-12-10T17:27:48",
+      "tt_id": "buffer:6b1b275affb008d72585538a",
+      "fb_posted_at": "2026-12-10T17:27:54",
+      "fb_id": "buffer:6b1b2766530e41ba4fddb97c"
     },
     {
       "id": 59,
@@ -1696,7 +1692,9 @@
         "#wojak",
         "#nostalgia"
       ],
-      "caption": "Things were great back when things were terrible."
+      "caption": "Things were great back when things were terrible.",
+      "posted_at": "2026-12-10T17:27:16",
+      "uri": "at://did:plc:xd6aezx2srwkebgyemyexipp/app.bsky.feed.post/3n4dwdy55pl22"
     },
     {
       "id": 67,

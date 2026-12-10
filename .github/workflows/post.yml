@@ -34,7 +34,12 @@ jobs:
       CONFIG_KEY: ${{ secrets.CONFIG_KEY }}
       PYTHONUNBUFFERED: "1"
     steps:
+      # Check out the branch as it is now, not as it was when the run was
+      # queued: a run that waited behind a long catch-up would otherwise use an
+      # old queue.json and post memes that were already posted.
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
 
       - name: Decide what to do
         id: mode
