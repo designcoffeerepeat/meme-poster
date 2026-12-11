@@ -1657,7 +1657,19 @@
       ],
       "caption": "Not a dating profile. A warning.",
       "posted_at": "2026-12-08T16:04:27",
-      "uri": "at://did:plc:xd6aezx2srwkebgyemyexipp/app.bsky.feed.post/3n46qs2vltd27"
+      "uri": "at://did:plc:xd6aezx2srwkebgyemyexipp/app.bsky.feed.post/3n46qs2vltd27",
+      "ig_posted_at": "2026-12-10T17:42:20",
+      "ig_id": "18019843850987150",
+      "instagram_catchup": true,
+      "x_posted_at": "2026-12-10T17:42:23",
+      "x_id": "buffer:6b1b2ace573182298180ab37",
+      "x_catchup": true,
+      "tt_posted_at": "2026-12-10T17:42:42",
+      "tt_id": "buffer:6b1b2ad8530e41ba4fde8dc8",
+      "tiktok_catchup": true,
+      "fb_posted_at": "2026-12-10T17:42:49",
+      "fb_id": "buffer:6b1b2ae403cb1d9c11a30d6d",
+      "facebook_catchup": true
     },
     {
       "id": 65,
@@ -1676,7 +1688,19 @@
       ],
       "caption": "Lyrics available upon request. Nobody has them.",
       "posted_at": "2026-12-09T16:04:19",
-      "uri": "at://did:plc:xd6aezx2srwkebgyemyexipp/app.bsky.feed.post/3n4bbaqfd332b"
+      "uri": "at://did:plc:xd6aezx2srwkebgyemyexipp/app.bsky.feed.post/3n4bbaqfd332b",
+      "ig_posted_at": "2026-12-10T18:43:01",
+      "ig_id": "18105788891643566",
+      "instagram_catchup": true,
+      "x_posted_at": "2026-12-10T18:43:06",
+      "x_id": "buffer:6b1b3908ffb008d7258a537b",
+      "x_catchup": true,
+      "tt_posted_at": "2026-12-10T18:43:25",
+      "tt_id": "buffer:6b1b39131f13833596b9d3bf",
+      "tiktok_catchup": true,
+      "fb_posted_at": "2026-12-10T18:43:32",
+      "fb_id": "buffer:6b1b391ffb84a69829f20d3e",
+      "facebook_catchup": true
     },
     {
       "id": 66,
@@ -1694,7 +1718,19 @@
       ],
       "caption": "Things were great back when things were terrible.",
       "posted_at": "2026-12-10T17:27:16",
-      "uri": "at://did:plc:xd6aezx2srwkebgyemyexipp/app.bsky.feed.post/3n4dwdy55pl22"
+      "uri": "at://did:plc:xd6aezx2srwkebgyemyexipp/app.bsky.feed.post/3n4dwdy55pl22",
+      "ig_posted_at": "2026-12-10T19:43:44",
+      "ig_id": "17914644294657424",
+      "instagram_catchup": true,
+      "x_posted_at": "2026-12-10T19:43:48",
+      "x_id": "buffer:6b1b4742ac1d802c2be261f8",
+      "x_catchup": true,
+      "tt_posted_at": "2026-12-10T19:44:05",
+      "tt_id": "buffer:6b1b474b0b61813c3cb19d0a",
+      "tiktok_catchup": true,
+      "fb_posted_at": "2026-12-10T19:44:11",
+      "fb_id": "buffer:6b1b47579b8eb9c2dd05bd08",
+      "facebook_catchup": true
     },
     {
       "id": 67,

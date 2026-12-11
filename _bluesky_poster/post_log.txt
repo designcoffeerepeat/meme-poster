@@ -1618,3 +1618,26 @@ RuntimeError: Buffer refused the Facebook post: Invalid post: Image could not be
 [2026-12-10 16:41:08] tiktok: catch-up posted item 63 (6/8) -> sent to TikTok via Buffer as a photo (post 6b1b1c69299f10b829f18705)
 [2026-12-10 16:41:15] facebook: catch-up posted item 63 (6/8) -> sent to Facebook via Buffer (post 6b1b1c76699ba699247f737f)
 [2026-12-10 16:41:16] Moved D5F2F105-A740-4E40-96B9-E4BC22C278FB.JPG into _posted (Dropbox).
+[2026-12-10 17:42:05] instagram: catching up 3 missed memes (items 64-66), one every 60 minutes.
+[2026-12-10 17:42:05] x: catching up 3 missed memes (items 64-66), one every 60 minutes.
+[2026-12-10 17:42:05] tiktok: catching up 3 missed memes (items 64-66), one every 60 minutes.
+[2026-12-10 17:42:05] facebook: catching up 3 missed memes (items 64-66), one every 60 minutes.
+[2026-12-10 17:42:20] instagram: catch-up posted item 64 (1/3) -> 18019843850987150
+[2026-12-10 17:42:23] x: catch-up posted item 64 (1/3) -> sent to X via Buffer (post 6b1b2ace573182298180ab37)
+[2026-12-10 17:42:30] tiktok: music video didn't work (Invalid post: Video could not be read from its URL.) - posting as a photo instead.
+[2026-12-10 17:42:42] tiktok: catch-up posted item 64 (1/3) -> sent to TikTok via Buffer as a photo (post 6b1b2ad8530e41ba4fde8dc8)
+[2026-12-10 17:42:49] facebook: catch-up posted item 64 (1/3) -> sent to Facebook via Buffer (post 6b1b2ae403cb1d9c11a30d6d)
+[2026-12-10 17:42:50] Moved E7375503-4D3D-4910-A03F-C0372506D006.JPG into _posted (Dropbox).
+[2026-12-10 18:43:01] instagram: catch-up posted item 65 (2/3) -> 18105788891643566
+[2026-12-10 18:43:06] x: catch-up posted item 65 (2/3) -> sent to X via Buffer (post 6b1b3908ffb008d7258a537b)
+[2026-12-10 18:43:12] tiktok: music video didn't work (Invalid post: Video could not be read from its URL.) - posting as a photo instead.
+[2026-12-10 18:43:25] tiktok: catch-up posted item 65 (2/3) -> sent to TikTok via Buffer as a photo (post 6b1b39131f13833596b9d3bf)
+[2026-12-10 18:43:32] facebook: catch-up posted item 65 (2/3) -> sent to Facebook via Buffer (post 6b1b391ffb84a69829f20d3e)
+[2026-12-10 18:43:33] Moved C91B5394-5A2C-447F-96AA-339D9627A08B.JPG into _posted (Dropbox).
+[2026-12-10 19:43:44] instagram: catch-up posted item 66 (3/3) -> 17914644294657424
+[2026-12-10 19:43:48] x: catch-up posted item 66 (3/3) -> sent to X via Buffer (post 6b1b4742ac1d802c2be261f8)
+[2026-12-10 19:43:53] tiktok: music video didn't work (Invalid post: Video could not be read from its URL.) - posting as a photo instead.
+[2026-12-10 19:44:05] tiktok: catch-up posted item 66 (3/3) -> sent to TikTok via Buffer as a photo (post 6b1b474b0b61813c3cb19d0a)
+[2026-12-10 19:44:11] facebook: catch-up posted item 66 (3/3) -> sent to Facebook via Buffer (post 6b1b47579b8eb9c2dd05bd08)
+[2026-12-10 19:44:13] Moved C5762064-974C-4968-93EF-5FE1F729AD70.JPG into _posted (Dropbox).
+[2026-12-10 19:44:13] Catch-up finished - all accounts are in step.
