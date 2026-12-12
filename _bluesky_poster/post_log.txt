@@ -1653,3 +1653,16 @@ RuntimeError: Buffer refused the Facebook post: Invalid post: Image could not be
 [2026-12-11 16:05:12] facebook: posted item 67 (4C4933C2-4F16-4A51-B115-8BBB3B06652F.JPG) -> sent to Facebook via Buffer (post 6b1c65838f298016c661bde4)
 [2026-12-11 16:05:14] Moved 4C4933C2-4F16-4A51-B115-8BBB3B06652F.JPG into _posted (Dropbox).
 [2026-12-11 16:05:14] facebook: 192 memes left in the queue.
+[2026-12-12 16:04:11] bluesky: posted item 68 (CA03CDDC-DEF2-4253-AE7D-05A9891DFE4B.JPG) -> at://did:plc:xd6aezx2srwkebgyemyexipp/app.bsky.feed.post/3n4isnarcwt24
+[2026-12-12 16:04:11] bluesky: 191 memes left in the queue.
+[2026-12-12 16:04:12] Instagram token refreshed (good for another 60 days).
+[2026-12-12 16:04:45] instagram: posted item 68 (CA03CDDC-DEF2-4253-AE7D-05A9891DFE4B.JPG) -> 18176706151458785
+[2026-12-12 16:04:45] instagram: 191 memes left in the queue.
+[2026-12-12 16:04:49] x: posted item 68 (CA03CDDC-DEF2-4253-AE7D-05A9891DFE4B.JPG) -> sent to X via Buffer (post 6b1db6ef466ad54a078e533e)
+[2026-12-12 16:04:49] x: 191 memes left in the queue.
+[2026-12-12 16:04:56] tiktok: music video didn't work (Invalid post: Video could not be read from its URL.) - posting as a photo instead.
+[2026-12-12 16:05:09] tiktok: posted item 68 (CA03CDDC-DEF2-4253-AE7D-05A9891DFE4B.JPG) -> sent to TikTok via Buffer as a photo (post 6b1db6fbe4127730e182b757)
+[2026-12-12 16:05:09] tiktok: 191 memes left in the queue.
+[2026-12-12 16:05:16] facebook: posted item 68 (CA03CDDC-DEF2-4253-AE7D-05A9891DFE4B.JPG) -> sent to Facebook via Buffer (post 6b1db708f30f22d706eafe63)
+[2026-12-12 16:05:18] Moved CA03CDDC-DEF2-4253-AE7D-05A9891DFE4B.JPG into _posted (Dropbox).
+[2026-12-12 16:05:18] facebook: 191 memes left in the queue.

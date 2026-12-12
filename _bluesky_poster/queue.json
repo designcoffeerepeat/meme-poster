@@ -1772,7 +1772,17 @@
         "#tarot",
         "#karma"
       ],
-      "caption": "Customer service from the cosmos."
+      "caption": "Customer service from the cosmos.",
+      "posted_at": "2026-12-12T16:04:11",
+      "uri": "at://did:plc:xd6aezx2srwkebgyemyexipp/app.bsky.feed.post/3n4isnarcwt24",
+      "ig_posted_at": "2026-12-12T16:04:45",
+      "ig_id": "18176706151458785",
+      "x_posted_at": "2026-12-12T16:04:49",
+      "x_id": "buffer:6b1db6ef466ad54a078e533e",
+      "tt_posted_at": "2026-12-12T16:05:09",
+      "tt_id": "buffer:6b1db6fbe4127730e182b757",
+      "fb_posted_at": "2026-12-12T16:05:16",
+      "fb_id": "buffer:6b1db708f30f22d706eafe63"
     },
     {
       "id": 69,
