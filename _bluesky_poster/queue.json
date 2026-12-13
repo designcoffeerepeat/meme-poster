@@ -1798,7 +1798,17 @@
         "#relatable",
         "#fitness"
       ],
-      "caption": "Deeply offended by the results."
+      "caption": "Deeply offended by the results.",
+      "posted_at": "2026-12-13T16:04:12",
+      "uri": "at://did:plc:xd6aezx2srwkebgyemyexipp/app.bsky.feed.post/3n4ld47yzkv25",
+      "ig_posted_at": "2026-12-13T16:04:42",
+      "ig_id": "18136088201481771",
+      "x_posted_at": "2026-12-13T16:04:46",
+      "x_id": "buffer:6b1f086d5f81751efe2d52a8",
+      "tt_posted_at": "2026-12-13T16:05:04",
+      "tt_id": "buffer:6b1f0876bee0e9daae0386ce",
+      "fb_posted_at": "2026-12-13T16:05:11",
+      "fb_id": "buffer:6b1f088357640054289f2b6d"
     },
     {
       "id": 70,
