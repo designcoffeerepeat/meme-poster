@@ -1878,7 +1878,17 @@
         "#food",
         "#soup"
       ],
-      "caption": "Not a competition. Soup wins anyway."
+      "caption": "Not a competition. Soup wins anyway.",
+      "posted_at": "2026-12-17T13:13:10",
+      "uri": "at://did:plc:xd6aezx2srwkebgyemyexipp/app.bsky.feed.post/3n4v3g2wrqx2t",
+      "ig_posted_at": "2026-12-17T13:13:29",
+      "ig_id": "18016141043771557",
+      "x_posted_at": "2026-12-17T13:13:33",
+      "x_id": "buffer:6b24264bd03bb74d1f1596cb",
+      "tt_posted_at": "2026-12-17T13:13:53",
+      "tt_id": "buffer:6b242657b39652c37ae5a042",
+      "fb_posted_at": "2026-12-17T13:14:01",
+      "fb_id": "buffer:6b242664937afc8f8090a7b1"
     },
     {
       "id": 73,
