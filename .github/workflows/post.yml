@@ -2,11 +2,12 @@ name: Post daily meme
 
 on:
   schedule:
-    # ~4 PM New York time, plus backup slots in case GitHub drops or delays a
+    # ~4 PM New York time, plus hourly backup slots until ~9 PM in case the
+    # Claude 4 PM task fails (e.g. usage limit) or GitHub drops or delays a
     # scheduled run. The gate below skips anything before 4 PM New York time or
     # once today's meme is out, and the script never posts twice a day.
     # (A Claude scheduled task starts the 4 PM run; these are cheap backups.)
-    - cron: "7 20,22 * * *"
+    - cron: "7 20-23,0-2 * * *"
     # Tuesday morning: copy new memes from Dropbox into _inbox for the Tuesday job.
     - cron: "0 13 * * 2"
   workflow_dispatch:
