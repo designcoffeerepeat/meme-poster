@@ -1930,7 +1930,17 @@
         "#ghostbusters",
         "#movies"
       ],
-      "caption": "The ghost was there first, legally speaking."
+      "caption": "The ghost was there first, legally speaking.",
+      "posted_at": "2026-12-19T16:04:05",
+      "uri": "at://did:plc:xd6aezx2srwkebgyemyexipp/app.bsky.feed.post/3n52fvjkoxt2g",
+      "ig_posted_at": "2026-12-19T16:04:19",
+      "ig_id": "18084941189559045",
+      "x_posted_at": "2026-12-19T16:04:23",
+      "x_id": "buffer:6b26f156ba690c34a1fc821a",
+      "tt_posted_at": "2026-12-19T16:04:32",
+      "tt_id": "buffer:6b26f15fc7a6e541bdeca8b6",
+      "fb_posted_at": "2026-12-19T16:04:39",
+      "fb_id": "buffer:6b26f163cdca2b4c2a3b31dd"
     },
     {
       "id": 75,
