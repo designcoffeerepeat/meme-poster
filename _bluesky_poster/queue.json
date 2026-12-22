@@ -4936,6 +4936,77 @@
         "#relatable"
       ],
       "caption": "Great onboarding, terrible exit interview."
+    },
+    {
+      "id": 261,
+      "mood": "deadpan",
+      "images": [
+        {
+          "file": "1BBD5C24-DFF5-476A-A50F-F51ECB2261BF.JPG",
+          "alt": "Screenshot of a Tumblr post by captainshroom: \"the year is 1888 / me, the first palaeontologist to dig up a triceratops skull, whispering softly: what the fuck, what the fuck, what the fuckkkk\""
+        }
+      ],
+      "hashtags": [
+        "#memes",
+        "#funny",
+        "#dinosaurs",
+        "#science",
+        "#History"
+      ],
+      "caption": "Peer review was brief and profane."
+    },
+    {
+      "id": 262,
+      "mood": "sneaky",
+      "images": [
+        {
+          "file": "5A43E309-8550-43EF-8808-A5C555E9F948.JPG",
+          "alt": "Screenshot of a tweet by vandul, @_vandul: \"my uncle actually got to meet the real Chris Hansen once in person he doesn't like talking about it tho\" Chris Hansen hosted To Catch a Predator, which confronted men caught in sting operations."
+        }
+      ],
+      "hashtags": [
+        "#memes",
+        "#darkhumor",
+        "#tv",
+        "#family"
+      ],
+      "caption": "Some family stories skip Thanksgiving."
+    },
+    {
+      "id": 263,
+      "mood": "nostalgic",
+      "images": [
+        {
+          "file": "7C5623B9-E78B-4232-AB11-C97AB223F14E.JPG",
+          "alt": "Caption: \"Whaler made scrimshawed whale ivory Sea Horse pie crimper, circa 1850\" above a photo of an ornate carved ivory pastry wheel shaped like a sea horse with a coiled tail and a serrated wheel. Below, a tweet by CRINGELLERS, @cringellers: \"String of words your grandpa lets out when he stubs his toe\""
+        }
+      ],
+      "hashtags": [
+        "#memes",
+        "#funny",
+        "#History",
+        "#antiques",
+        "#relatable"
+      ],
+      "caption": "Grandpa has a very specific vocabulary."
+    },
+    {
+      "id": 264,
+      "mood": "nostalgic",
+      "images": [
+        {
+          "file": "D2A29CE6-94AB-44AE-9318-F24D0F2DD9B2.JPG",
+          "alt": "Screenshot of a tweet by alex, @_unwell: \"calling things \"bogus\" kind of fell off, even though the forces of bogusness are stronger than ever in society\" Below, a Tumblr post by timetravelingsherlockian showing a five-face rating scale from a red frown to a green smile, relabeled \"Bogus\", \"Most Heinous\", \"*air guitar*\", \"Excellent\", \"Most Excellent\", captioned: \"We should go back to rating everything like Bill and Ted. Those guys were onto something.\" A reference to the 1989 movie Bill & Ted's Excellent Adventure."
+        }
+      ],
+      "hashtags": [
+        "#memes",
+        "#funny",
+        "#movies",
+        "#80s",
+        "#nostalgia"
+      ],
+      "caption": "Society is currently rated most heinous."
     }
   ],
   "excluded": {
