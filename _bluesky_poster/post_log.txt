@@ -1770,3 +1770,4 @@ RuntimeError: Buffer refused the Facebook post: Invalid post: Image could not be
 [2026-12-21 16:04:56] Moved EA7F82CC-9B28-4C5B-B201-9AC01EDEDB3E.JPG into _posted (Dropbox).
 [2026-12-21 16:04:56] facebook: 183 memes left in the queue.
 [2026-12-22 13:45:12] New-meme check: 3 new meme(s) copied to _inbox for the Tuesday job: 1BBD5C24-DFF5-476A-A50F-F51ECB2261BF.JPG, 5A43E309-8550-43EF-8808-A5C555E9F948.JPG, 7C5623B9-E78B-4232-AB11-C97AB223F14E.JPG
+[2026-12-22 14:49:46] New-meme check: 0 new meme(s) copied to _inbox for the Tuesday job.
