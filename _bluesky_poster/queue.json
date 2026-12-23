@@ -2034,7 +2034,17 @@
         "#relatable",
         "#email"
       ],
-      "caption": "Bold of them to hide it in 4-point font."
+      "caption": "Bold of them to hide it in 4-point font.",
+      "posted_at": "2026-12-23T16:03:56",
+      "uri": "at://did:plc:xd6aezx2srwkebgyemyexipp/app.bsky.feed.post/3n5ehqxfbha26",
+      "ig_posted_at": "2026-12-23T16:04:06",
+      "ig_id": "18052738814834336",
+      "x_posted_at": "2026-12-23T16:04:10",
+      "x_id": "buffer:6b2c37482880381f19133d60",
+      "tt_posted_at": "2026-12-23T16:04:27",
+      "tt_id": "buffer:6b2c3750ee91708c6ed118a5",
+      "fb_posted_at": "2026-12-23T16:04:39",
+      "fb_id": "buffer:6b2c375d0af4bcbb62622856"
     },
     {
       "id": 79,
