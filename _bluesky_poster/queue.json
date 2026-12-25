@@ -2087,7 +2087,17 @@
         "#shitpost",
         "#humor"
       ],
-      "caption": "Amen, presumably."
+      "caption": "Amen, presumably.",
+      "posted_at": "2026-12-25T16:04:04",
+      "uri": "at://did:plc:xd6aezx2srwkebgyemyexipp/app.bsky.feed.post/3n5jioztuk72x",
+      "ig_posted_at": "2026-12-25T16:04:16",
+      "ig_id": "18124982842955254",
+      "x_posted_at": "2026-12-25T16:04:19",
+      "x_id": "buffer:6b2eda5220526577bb7fc342",
+      "tt_posted_at": "2026-12-25T16:04:36",
+      "tt_id": "buffer:6b2eda5ab240e18b87a8fa6e",
+      "fb_posted_at": "2026-12-25T16:04:43",
+      "fb_id": "buffer:6b2eda669150bd720a6693f4"
     },
     {
       "id": 81,
