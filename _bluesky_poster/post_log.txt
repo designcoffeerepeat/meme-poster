@@ -1819,3 +1819,26 @@ RuntimeError: Buffer refused the Facebook post: Invalid post: Image could not be
 [2026-12-25 16:04:43] facebook: posted item 80 (1DD6AF85-55C6-455E-9A78-43C9DC806086.JPG) -> sent to Facebook via Buffer (post 6b2eda669150bd720a6693f4)
 [2026-12-25 16:04:44] Moved 1DD6AF85-55C6-455E-9A78-43C9DC806086.JPG into _posted (Dropbox).
 [2026-12-25 16:04:44] facebook: 183 memes left in the queue.
+[2026-12-26 16:04:08] bluesky: posted item 81 (91E01C9B-3FB8-4274-B584-8D9DDB5DF08E.JPG) -> at://did:plc:xd6aezx2srwkebgyemyexipp/app.bsky.feed.post/3n5lz634ep52f
+[2026-12-26 16:04:08] bluesky: 182 memes left in the queue.
+[2026-12-26 16:04:17] instagram: ERROR posting item 81 (91E01C9B-3FB8-4274-B584-8D9DDB5DF08E.JPG): POST https://graph.instagram.com/17841460760533008/media_publish failed: HTTP 400 {"error":{"message":"The requested resource does not exist","type":"OAuthException","code":24,"error_subcode":2207006,"is_transient":false,"error_user_title":"Media Not Found","error_user_msg":"The media with 18,001,598,082,025,352 cannot be found.","fbtrace_id":"AcS7P6mPWT_ygTzNbk4_6j9"}}
+Traceback (most recent call last):
+  File "/home/runner/work/meme-poster/meme-poster/_bluesky_poster/post_meme.py", line 1124, in main
+    ref = POSTERS[p](cfg, item, paths)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/meme-poster/meme-poster/_bluesky_poster/post_meme.py", line 521, in ig_post
+    media = api.post(f"{user_id}/media_publish", creation_id=container)["id"]
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/meme-poster/meme-poster/_bluesky_poster/post_meme.py", line 476, in post
+    return json.loads(http("POST", f"{self.base}/{path}",
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/meme-poster/meme-poster/_bluesky_poster/post_meme.py", line 125, in http
+    raise RuntimeError(f"{method} {url.split('?')[0]} failed: HTTP {e.code} {detail}") from None
+RuntimeError: POST https://graph.instagram.com/17841460760533008/media_publish failed: HTTP 400 {"error":{"message":"The requested resource does not exist","type":"OAuthException","code":24,"error_subcode":2207006,"is_transient":false,"error_user_title":"Media Not Found","error_user_msg":"The media with 18,001,598,082,025,352 cannot be found.","fbtrace_id":"AcS7P6mPWT_ygTzNbk4_6j9"}}
+[2026-12-26 16:04:20] x: posted item 81 (91E01C9B-3FB8-4274-B584-8D9DDB5DF08E.JPG) -> sent to X via Buffer (post 6b302bd308ffecf39ea1ccf2)
+[2026-12-26 16:04:20] x: 182 memes left in the queue.
+[2026-12-26 16:04:26] tiktok: music video didn't work (Invalid post: Video could not be read from its URL.) - posting as a photo instead.
+[2026-12-26 16:04:38] tiktok: posted item 81 (91E01C9B-3FB8-4274-B584-8D9DDB5DF08E.JPG) -> sent to TikTok via Buffer as a photo (post 6b302bdc08ffecf39ea1d158)
+[2026-12-26 16:04:38] tiktok: 182 memes left in the queue.
+[2026-12-26 16:04:46] facebook: posted item 81 (91E01C9B-3FB8-4274-B584-8D9DDB5DF08E.JPG) -> sent to Facebook via Buffer (post 6b302be8e70c382fd898ff5e)
+[2026-12-26 16:04:46] facebook: 182 memes left in the queue.
