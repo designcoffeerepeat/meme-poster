@@ -1842,3 +1842,10 @@ RuntimeError: POST https://graph.instagram.com/17841460760533008/media_publish f
 [2026-12-26 16:04:38] tiktok: 182 memes left in the queue.
 [2026-12-26 16:04:46] facebook: posted item 81 (91E01C9B-3FB8-4274-B584-8D9DDB5DF08E.JPG) -> sent to Facebook via Buffer (post 6b302be8e70c382fd898ff5e)
 [2026-12-26 16:04:46] facebook: 182 memes left in the queue.
+[2026-12-26 18:33:28] bluesky: already posted today - nothing to do.
+[2026-12-26 18:33:41] instagram: posted item 81 (91E01C9B-3FB8-4274-B584-8D9DDB5DF08E.JPG) -> 17873706816678431
+[2026-12-26 18:33:42] Moved 91E01C9B-3FB8-4274-B584-8D9DDB5DF08E.JPG into _posted (Dropbox).
+[2026-12-26 18:33:42] instagram: 182 memes left in the queue.
+[2026-12-26 18:33:42] x: already posted today - nothing to do.
+[2026-12-26 18:33:42] tiktok: already posted today - nothing to do.
+[2026-12-26 18:33:42] facebook: already posted today - nothing to do.
