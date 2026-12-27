@@ -2140,7 +2140,17 @@
         "#batman",
         "#comics"
       ],
-      "caption": "Gotham's finest response plan."
+      "caption": "Gotham's finest response plan.",
+      "posted_at": "2026-12-27T16:04:26",
+      "uri": "at://did:plc:xd6aezx2srwkebgyemyexipp/app.bsky.feed.post/3n5ojnj7ter2q",
+      "ig_posted_at": "2026-12-27T16:04:40",
+      "ig_id": "18100540196155327",
+      "x_posted_at": "2026-12-27T16:04:44",
+      "x_id": "buffer:6b317d6b463a1e36788f089d",
+      "tt_posted_at": "2026-12-27T16:05:04",
+      "tt_id": "buffer:6b317d75463a1e36788f1300",
+      "fb_posted_at": "2026-12-27T16:05:16",
+      "fb_id": "buffer:6b317d8365381f754b5eaebf"
     },
     {
       "id": 83,

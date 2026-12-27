@@ -1849,3 +1849,16 @@ RuntimeError: POST https://graph.instagram.com/17841460760533008/media_publish f
 [2026-12-26 18:33:42] x: already posted today - nothing to do.
 [2026-12-26 18:33:42] tiktok: already posted today - nothing to do.
 [2026-12-26 18:33:42] facebook: already posted today - nothing to do.
+[2026-12-27 16:04:26] bluesky: posted item 82 (D622FCF1-0E26-4787-830B-A77FCDEBA3E9.JPG) -> at://did:plc:xd6aezx2srwkebgyemyexipp/app.bsky.feed.post/3n5ojnj7ter2q
+[2026-12-27 16:04:26] bluesky: 181 memes left in the queue.
+[2026-12-27 16:04:26] Instagram token refreshed (good for another 60 days).
+[2026-12-27 16:04:40] instagram: posted item 82 (D622FCF1-0E26-4787-830B-A77FCDEBA3E9.JPG) -> 18100540196155327
+[2026-12-27 16:04:40] instagram: 181 memes left in the queue.
+[2026-12-27 16:04:44] x: posted item 82 (D622FCF1-0E26-4787-830B-A77FCDEBA3E9.JPG) -> sent to X via Buffer (post 6b317d6b463a1e36788f089d)
+[2026-12-27 16:04:44] x: 181 memes left in the queue.
+[2026-12-27 16:04:50] tiktok: music video didn't work (Invalid post: Video could not be read from its URL.) - posting as a photo instead.
+[2026-12-27 16:05:04] tiktok: posted item 82 (D622FCF1-0E26-4787-830B-A77FCDEBA3E9.JPG) -> sent to TikTok via Buffer as a photo (post 6b317d75463a1e36788f1300)
+[2026-12-27 16:05:04] tiktok: 181 memes left in the queue.
+[2026-12-27 16:05:16] facebook: posted item 82 (D622FCF1-0E26-4787-830B-A77FCDEBA3E9.JPG) -> sent to Facebook via Buffer (post 6b317d8365381f754b5eaebf)
+[2026-12-27 16:05:18] Moved D622FCF1-0E26-4787-830B-A77FCDEBA3E9.JPG into _posted (Dropbox).
+[2026-12-27 16:05:18] facebook: 181 memes left in the queue.
