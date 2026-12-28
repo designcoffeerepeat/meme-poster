@@ -2166,7 +2166,17 @@
         "#comics",
         "#christmas"
       ],
-      "caption": "Ebenezer has found his calling."
+      "caption": "Ebenezer has found his calling.",
+      "posted_at": "2026-12-28T16:04:08",
+      "uri": "at://did:plc:xd6aezx2srwkebgyemyexipp/app.bsky.feed.post/3n5r23vok7y23",
+      "ig_posted_at": "2026-12-28T16:04:20",
+      "ig_id": "18106673375399238",
+      "x_posted_at": "2026-12-28T16:04:24",
+      "x_id": "buffer:6b32ced6308dc3a0c6475592",
+      "tt_posted_at": "2026-12-28T16:04:43",
+      "tt_id": "buffer:6b32cee161da62bb5d332358",
+      "fb_posted_at": "2026-12-28T16:04:51",
+      "fb_id": "buffer:6b32ceedb3ada33986886965"
     },
     {
       "id": 84,
