@@ -2192,7 +2192,17 @@
         "#truecrime",
         "#tattoos"
       ],
-      "caption": "A lifestyle brand."
+      "caption": "A lifestyle brand.",
+      "posted_at": "2026-12-29T16:04:12",
+      "uri": "at://did:plc:xd6aezx2srwkebgyemyexipp/app.bsky.feed.post/3n5tkkxadxy23",
+      "ig_posted_at": "2026-12-29T16:04:24",
+      "ig_id": "18240926035325271",
+      "x_posted_at": "2026-12-29T16:04:29",
+      "x_id": "buffer:6b34205bee76f8b08e2579be",
+      "tt_posted_at": "2026-12-29T16:04:47",
+      "tt_id": "buffer:6b342065929979eff7713387",
+      "fb_posted_at": "2026-12-29T16:04:54",
+      "fb_id": "buffer:6b3420718c7ad6599ff361d2"
     },
     {
       "id": 85,
