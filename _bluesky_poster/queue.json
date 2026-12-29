@@ -5077,6 +5077,131 @@
         "#nostalgia"
       ],
       "caption": "Society is currently rated most heinous."
+    },
+    {
+      "id": 265,
+      "mood": "deadpan",
+      "images": [
+        {
+          "file": "3BAE666C-F8AF-46E7-A85C-32DA9F0069DC.JPG",
+          "alt": "Screenshot of a tweet by Molly Priddy, @mollypriddy: \"ironically, i WAS doing well, and then your email found me.\" A twist on the stock email opener \"I hope this email finds you well.\""
+        }
+      ],
+      "hashtags": [
+        "#memes",
+        "#funny",
+        "#work",
+        "#relatable"
+      ],
+      "caption": "Per my last email, I was fine."
+    },
+    {
+      "id": 266,
+      "mood": "nostalgic",
+      "images": [
+        {
+          "file": "6C5CBEFC-871F-4DC5-984F-C66CD3BA3979.JPG",
+          "alt": "Caption: \"the fuck kinda pizza place is this\" above an illustration from an old Teenage Mutant Ninja Turtles anti-drug booklet. Text in the illustration: \"So let's have a pizza with extra cheese. No anchovies, if you please. No crack, no smack, no angel dust-\" Raphael, the turtle in the red mask, sits at a diner table with two boys while a smiling waitress stands behind the counter."
+        }
+      ],
+      "hashtags": [
+        "#memes",
+        "#funny",
+        "#tmnt",
+        "#80s",
+        "#comics"
+      ],
+      "caption": "Cowabunga, but make it D.A.R.E."
+    },
+    {
+      "id": 267,
+      "mood": "sneaky",
+      "images": [
+        {
+          "file": "73AA2DEE-0ECF-431B-AE76-0D54AE257D27.JPG",
+          "alt": "Screenshot of a tweet: \"Hate to bring this up in the middle of a heist but when I said I was a safe cracker I meant I'm a chill white guy\" 12:27 PM, Jun 16, 2024, 7.1M Views. Below, an empty speech bubble points to Bilbo Baggins (Martin Freeman) from The Hobbit, smiling with a walking stick and a pack. A nod to Bilbo being hired as the dwarves' burglar."
+        }
+      ],
+      "hashtags": [
+        "#memes",
+        "#funny",
+        "#lotr",
+        "#thehobbit",
+        "#movies"
+      ],
+      "caption": "The vetting process was a bit thin."
+    },
+    {
+      "id": 268,
+      "mood": "nostalgic",
+      "images": [
+        {
+          "file": "88A606CA-6709-4D15-8D5B-54798B55BB01.JPG",
+          "alt": "Text post on a dark background: \"*London, 1592* Pizza Boy: Hark! I hast brought thine order. Lusty Wench: Alas, I hath not a tuppence to pay for thy cheesed bread! Mayhap there is some other way thou canst get thine... pound of flesh? Pizza Boy: Gadzooks! *funky lute music begins*\" A Shakespearean spoof of the cheesy pizza delivery movie cliche."
+        }
+      ],
+      "hashtags": [
+        "#memes",
+        "#funny",
+        "#History",
+        "#shakespeare",
+        "#pizza"
+      ],
+      "caption": "Tipping culture has a long history."
+    },
+    {
+      "id": 269,
+      "mood": "silly",
+      "images": [
+        {
+          "file": "9922E350-4ACE-4644-A812-E893D15E9E36.JPG",
+          "alt": "Screenshot of a tweet by Kyle, @KyleTrainEmoji: \"Frodo: I will take the Ring to Mordor / Elrond: so be i- / Frodo: I am totally adventurepilled / Elrond: / Frodo: i'm in my Fellowship arc. I'm basically questmaxxing but with a shirecore aesthetic / Elrond: / Elrond: can we get someone else\" The Council of Elrond scene from The Lord of the Rings, retold in internet slang."
+        }
+      ],
+      "hashtags": [
+        "#memes",
+        "#funny",
+        "#lotr",
+        "#tolkien",
+        "#books"
+      ],
+      "caption": "Rivendell HR has concerns."
+    },
+    {
+      "id": 270,
+      "mood": "silly",
+      "images": [
+        {
+          "file": "E1ADB014-5605-4919-B847-BE54B6D3E4CD.JPG",
+          "alt": "Text: \"She's sad, You're broken.\" with some letters highlighted in white so it sounds out \"Hadouken\". Below, pixel art of Ryu from Street Fighter throwing his blue Hadouken fireball."
+        }
+      ],
+      "hashtags": [
+        "#memes",
+        "#funny",
+        "#gaming",
+        "#streetfighter",
+        "#puns"
+      ],
+      "caption": "Couples therapy, arcade edition."
+    },
+    {
+      "id": 271,
+      "mood": "wholesome",
+      "images": [
+        {
+          "file": "FBDFBF1D-FDF6-4671-A303-18CCDEF2694A.JPG",
+          "alt": "Reddit post from the LoveForRedditors community: \"Mr. Rogers wearing a Bob Ross t-shirt chillin with Steve Irwin in front of a rainbow\". Photo of Fred Rogers smiling and pointing at his white \"Good Vibes Only\" Bob Ross t-shirt, with Steve Irwin's arm around his shoulder and a faint rainbow in the sky behind them. Bottom caption: \"Make America Whatever This Is Again\""
+        }
+      ],
+      "hashtags": [
+        "#memes",
+        "#funny",
+        "#MrRogers",
+        "#BobRoss",
+        "#wholesome"
+      ],
+      "caption": "Peak civilization, briefly achieved."
     }
   ],
   "excluded": {
